@@ -11,7 +11,7 @@ Start by importing Sakurajima into your file and passing in the required details
 Example:
 
 ```
-from Sakurajima.api import Sakurajima
+from Sakurajima import Sakurajima
 username = [YOUR_USERNAME]
 userID = [YOUR_USERID]
 authToken = [YOUR_AUTH_TOKEN]
