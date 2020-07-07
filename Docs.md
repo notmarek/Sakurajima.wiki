@@ -2,7 +2,7 @@
 Sakurajima is a python wrapper around the aniwatch.me API. Apart from providing access to the aniwatch API, Sakurajima has additional functionality like the ability to download episode in your selected quality. 
 
 ## Requirements
-Sakurajima requires you to have an aniwatch.me account beforehand. It needs your username, user ID and your authorization token to work. Checkout the repository's [README](../blob/master/README.md) file for instructions on how to get these details.
+Sakurajima requires you to have an aniwatch.me account beforehand. It needs your username, user ID and your authorization token to work. Checkout [this wiki page](https://github.com/veselysps/Sakurajima/wiki/How-to-get-username,-user-ID,-authorization-token.) for instructions on how to get these details.
 
 ## Getting started
 Got the above details? Lets jump in. 
